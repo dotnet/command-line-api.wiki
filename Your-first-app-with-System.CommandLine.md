@@ -65,7 +65,8 @@ static int Main(string[] args)
 
     rootCommand.Description = "My sample app";
 
-    rootCommand.Handler = CommandHandler.Create<int, bool, FileInfo>((intOption, boolOption, fileOption) =>
+   // Note that the parameters of the handler method are matched according to the names of the options
+   rootCommand.Handler = CommandHandler.Create<int, bool, FileInfo>((intOption, boolOption, fileOption) =>
     {
         Console.WriteLine($"The value for --int-option is: {intOption}");
         Console.WriteLine($"The value for --bool-option is: {boolOption}");
