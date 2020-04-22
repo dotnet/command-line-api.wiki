@@ -16,7 +16,7 @@
 
 How to
 
-* [Add a subcommand](How-To#Add-a-subcommand)
+* [Add a subcommand (or verb)](How-To#Add-a-subcommand)
 * [Add an alias to an option or command](How-To#Add-an-alias-to-an-option-or-command)
 * [Call a method](How-To#Call-a-method)
 * [Pass parameters to a method](How-To#Pass-parameters-to-a-method)
