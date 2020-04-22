@@ -30,32 +30,32 @@ The following command lines will be equivalent:
 > myapp serialise
 ```
 
-## Add a subcommand
+## Add a subcommand (or verb)
 
-Commands can have child commands and can nest as many levels as you like. You can add a subcommand like this:
+Commands can have child commands, often called verbs, and these can nest as many levels as you like. You can add a subcommand like this:
 
 ```csharp
-var command = new RootCommand("command");
-var subcommand = new Command("subcommand");
-command.Add(subcommand);
-var subsubcommand = new Command("subsubcommand");
-subcommand.Add(subsubcommand);
+var parent = RootCommand("parent");
+var child = new Command("child");
+parent.Add(child);
+var grandchild = new Command("grandchild");
+child.Add(grandchild);
 ```
 
 The innermost subcommand in this example can be invoked like this:
 
 ```console
-> command subcommand subsubcommand
+> parent child grandchild
 ```
 
 Collection initializer syntax is supported, so the following is equivalent:
 
 ```csharp
-var command = new RootCommand("command")
+var parent = new RootCommand("parent")
 {
-    new Command("subcommand")
+    new Command("child")
     {
-        new Command("subsubcommand")
+        new Command("grandchild")
     }
 };
 ```
