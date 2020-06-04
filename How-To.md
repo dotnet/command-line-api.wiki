@@ -1,5 +1,11 @@
 # How To
 
+## Add tab completion
+
+This needs to be done by each user because tab-completion is shell specific. 
+
+In System.CommandLine, "sugggest" refers to tab completion. [You can find scripts to run for tab completion here:](https://github.com/dotnet/command-line-api.wiki.git)
+
 ## Add an alias to an option or command
 
 Both commands and options support [aliases](Concepts#Aliases). You can add an alias to an option like this:
