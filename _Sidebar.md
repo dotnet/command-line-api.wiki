@@ -3,7 +3,7 @@
 [Syntax Concepts and Parser](Syntax-Concepts-and-Parser)
 
 ##### Features
-* [Suggestions](Features-overview#Suggestions)
+* [Suggestions (tab completion)](Features-overview#Suggestions)
 * [Help](Features-overview#Help)
 * [Version option](Features-overview#version-option)
 * [Parse preview](Features-overview#parse-preview)
