@@ -8,6 +8,7 @@
 * [Version option](Features-overview#version-option)
 * [Parse preview](Features-overview#parse-preview)
 * [Debugging](Features-overview#debugging)
+* [Response files](Features-overview#Response-files)
 * [Termination handling](Process-termination-handling)
 
 ##### Your first app
